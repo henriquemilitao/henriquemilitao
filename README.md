@@ -20,8 +20,8 @@ O código desses quatro é privado. Cada página mostra as telas, o problema e a
 - [portfolio](https://github.com/henriquemilitao/portfolio): este portfólio, com cordas de baixo que vibram pela física dos harmônicos. Next.js, TypeScript e testes.
 - [custos-militao](https://github.com/henriquemilitao/custos-militao): o UpMoney, controle financeiro que calcula quanto dá para gastar em cada semana. Next.js, Prisma e PostgreSQL.
 - [site-pianissima](https://github.com/henriquemilitao/site-pianissima): site da escola, com piano, violão e bateria que dá para tocar no navegador. Next.js e Tailwind CSS.
-- [brinde](https://github.com/henriquemilitao/brinde): demonstração de um site de paquera para usar dentro do bar. React e TypeScript.
-- [anjo-de-plantao](https://github.com/henriquemilitao/anjo-de-plantao): o risco de cada coisa do dia a dia, com dado de verdade. React, TypeScript e testes.
+
+Também no ar: [Brinde](https://brinde-one.vercel.app), demonstração de um site de paquera para usar dentro do bar, e [Anjo de Plantão](https://anjo-de-plantao.vercel.app), que mostra o risco de cada coisa do dia a dia com dado de verdade. Os dois em React e TypeScript.
 
 ## Com o que eu trabalho
 
