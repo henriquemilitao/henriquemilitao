@@ -1,53 +1,31 @@
-# Olá, eu sou Henrique Militão! 👋
+[![Henrique Militão, desenvolvedor back-end e full stack júnior](capa.svg)](https://henrique-militao-dev.vercel.app)
 
-### Engenheiro de Software | Full Stack & Backend Focused
+Moro em Campo Grande, MS, e me formei em Engenharia de Software pela UFMS em dezembro de 2025. Em 2026 coloquei dois produtos no ar: um sistema usado por médicos e o app de uma escola de música. **Busco vaga júnior, remota ou em Campo Grande.**
 
-Sou um Engenheiro de Software recém-formado pela UFMS, focado na construção de sistemas escaláveis e robustos. Minha abordagem é **"Problem-First"**: a tecnologia é o meio para resolver dores reais de negócio.
+[Portfólio](https://henrique-militao-dev.vercel.app) | [LinkedIn](https://www.linkedin.com/in/henrique-militao) | [Currículo](https://henrique-militao-dev.vercel.app/Curriculo_Henrique_Militao.pdf) | henriquemilitao35@gmail.com
 
-Embora atue como Full Stack, tenho uma paixão especial por **Backend**, **Modelagem de Dados** e **Testes Automatizados/QA**.
+## O que eu fiz em 2026
 
----
+| Projeto | O que é | Feito com |
+| :-- | :-- | :-- |
+| [WardMed](https://henrique-militao-dev.vercel.app/projetos/wardmed) | O médico registra a evolução ao lado do leito e copia o texto pronto. Site no ar, usado por médicos, e app Android em análise. | NestJS, Prisma, PostgreSQL, React Native |
+| [Pianíssima](https://henrique-militao-dev.vercel.app/projetos/pianissima) | App de escola de música, na Google Play, com agenda e mensalidade por Pix. | NestJS, Prisma, PostgreSQL, React Native |
+| [Sua Obra](https://henrique-militao-dev.vercel.app/projetos/sua-obra) | Investidores acompanham a obra por fotos, e a construtora controla gastos e aportes. | NestJS, React, PostgreSQL, AWS S3 |
+| [robo-atendente](https://henrique-militao-dev.vercel.app/projetos/robo-atendente) | Protótipo de atendente de WhatsApp com IA, que tira dúvidas e marca horário. | NestJS, PostgreSQL, API da Anthropic |
 
-### 🛠️ Tech Stack & Ferramentas
+O código desses quatro é privado. Cada página mostra as telas, o problema e as decisões técnicas.
 
-**Backend & Languages**
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
+## Código aberto
 
-**Databases & Infra**
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+- [portfolio](https://github.com/henriquemilitao/portfolio): este portfólio, com cordas de baixo que vibram pela física dos harmônicos. Next.js, TypeScript e testes.
+- [custos-militao](https://github.com/henriquemilitao/custos-militao): o UpMoney, controle financeiro que calcula quanto dá para gastar em cada semana. Next.js, Prisma e PostgreSQL.
+- [site-pianissima](https://github.com/henriquemilitao/site-pianissima): site da escola, com piano, violão e bateria que dá para tocar no navegador. Next.js e Tailwind CSS.
+- [brinde](https://github.com/henriquemilitao/brinde): demonstração de um site de paquera para usar dentro do bar. React e TypeScript.
+- [anjo-de-plantao](https://github.com/henriquemilitao/anjo-de-plantao): o risco de cada coisa do dia a dia, com dado de verdade. React, TypeScript e testes.
 
-**Frontend & Mobile**
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+## Com o que eu trabalho
 
----
-
-### 🚀 Projetos em Destaque
-
-| Projeto | Stack | Descrição |
-| :--- | :--- | :--- |
-| **[SaaS Financeiro](https://github.com/henriquemilitao/custos-militao)** | Next.js 15, Prisma, Postgres | Plataforma de controle orçamentário com lógica complexa de recorrência e projeção de gastos. |
-| **[FSW Donalds](https://github.com/henriquemilitao/fsw-donalds)** | Next.js, Stripe, Tailwind | Sistema de auto-atendimento com integração real de pagamentos e gestão de pedidos. |
-| **[DevMovies](https://github.com/henriquemilitao/devmovies-front)** | React, Axios, API | Consumo otimizado de API externa (TMDB) com foco em performance e UI. |
-
----
-
-### 📫 Contato
-
-* 💼 **LinkedIn:** [linkedin.com/in/henrique-militao](https://linkedin.com/in/henrique-militao)
-* 🌐 **Portfólio:** [Link do seu site na Vercel]
-* 📧 **Email:** henriquemilitao35@gmail.com
-
----
-<p align="center">
-  <i>"Não escrevo apenas código, construo soluções."</i>
-</p>
+- **Back-end:** Node.js, NestJS, TypeScript, PostgreSQL, Prisma, TypeORM, Laravel
+- **Front-end e mobile:** React, Next.js, React Native (Expo), Tailwind CSS
+- **Testes e entrega:** Jest, Vitest, Pest, Laravel Dusk, Docker, GitHub Actions, AWS S3
+- **IA:** API da Anthropic nos produtos e Claude Code no dia a dia, com testes a cada mudança
