@@ -1,4 +1,4 @@
-[![Henrique Militão, desenvolvedor back-end e full stack júnior](capa.svg)](https://henrique-militao-dev.vercel.app)
+[![Henrique Militão, desenvolvedor back-end e full stack júnior](capa.jpg)](https://henrique-militao-dev.vercel.app)
 
 Moro em Campo Grande, MS, e me formei em Engenharia de Software pela UFMS em dezembro de 2025. Em 2026 coloquei dois produtos no ar: um sistema usado por médicos e o app de uma escola de música. **Busco vaga júnior, remota ou em Campo Grande.**
 
@@ -17,7 +17,7 @@ O código desses quatro é privado. Cada página mostra as telas, o problema e a
 
 ## Código aberto
 
-- [portfolio](https://github.com/henriquemilitao/portfolio): este portfólio, com cordas de baixo que vibram pela física dos harmônicos. Next.js, TypeScript e testes.
+- [portfolio](https://github.com/henriquemilitao/portfolio): este portfólio, com as telas dos projetos em fotos feitas em 3D. Next.js, TypeScript e testes.
 - [custos-militao](https://github.com/henriquemilitao/custos-militao): o UpMoney, controle financeiro que calcula quanto dá para gastar em cada semana. Next.js, Prisma e PostgreSQL.
 - [site-pianissima](https://github.com/henriquemilitao/site-pianissima): site da escola, com piano, violão e bateria que dá para tocar no navegador. Next.js e Tailwind CSS.
 
